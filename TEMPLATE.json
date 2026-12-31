@@ -1,0 +1,12 @@
+{
+  "title": "Lung cancer risk prediction with machine learning",
+  "type": "Final year project",
+  "course": "BS Computational Mathematics with Data Analytics",
+  "session": "Fall 2026",
+  "date": "2026-12-30",
+  "students": ["Student name 1", "Student name 2"],
+  "summary": "Two or three plain sentences: the problem, the data, the method and what the students found.",
+  "video": "https://www.youtube.com/watch?v=...",
+  "slides": "projects/fall-2026/lung-cancer/slides.pdf",
+  "code": "https://github.com/..."
+}
