@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Lung cancer risk prediction with synthetic data and ensemble learning",
+    "type": "Final year project",
+    "course": "Machine learning · synthetic data",
+    "session": "2026",
+    "date": "2026-06-18",
+    "students": ["Maham"],
+    "summary": "Maham grew a dataset of 1,000 clinical and lifestyle records (24 features) to 5,000 records with SMOTE synthetic data, then compared Random Forest, a neural network, logistic regression and an ensemble model. The ensemble reached 99.3% accuracy, the synthetic data lifted the neural network from 84.3% to 97.4%, and passive smoking, obesity and fatigue came out as the strongest risk factors."
+  }
+]
